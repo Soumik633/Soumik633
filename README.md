@@ -159,6 +159,8 @@ Automation and problem-solving keep me curious, and I learn best by building som
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/streak.svg" alt="Soumik633's GitHub contribution streak and daily contributions" width="100%">
+  <br><br>
+  <img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/contributions-3d.svg" alt="Soumik633's 3D GitHub contribution graph" width="100%">
 </div>
 
 <div align="center"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/divider.svg" alt="" width="100%"></div>
