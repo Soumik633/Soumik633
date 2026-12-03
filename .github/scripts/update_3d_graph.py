@@ -42,7 +42,15 @@ def shade_level(count: int, max_count: int) -> int:
     return 4
 
 
-def iso_bar(cx: float, cy: float, sx: float, sy: float, h: float, colors: tuple[str, str, str]) -> str:
+def iso_bar(
+    cx: float,
+    cy: float,
+    sx: float,
+    sy: float,
+    h: float,
+    colors: tuple[str, str, str],
+    tooltip: str,
+) -> str:
     top_c, left_c, right_c = colors
     top_pts = (
         f"{cx:.1f},{cy - sy - h:.1f} "
@@ -63,9 +71,12 @@ def iso_bar(cx: float, cy: float, sx: float, sy: float, h: float, colors: tuple[
         f"{cx:.1f},{cy + sy:.1f}"
     )
     return (
-        f'  <polygon points="{left_pts}" fill="{left_c}"/>\n'
-        f'  <polygon points="{right_pts}" fill="{right_c}"/>\n'
-        f'  <polygon points="{top_pts}" fill="{top_c}"/>'
+        f"  <g>\n"
+        f"    <title>{tooltip}</title>\n"
+        f'    <polygon points="{left_pts}" fill="{left_c}"/>\n'
+        f'    <polygon points="{right_pts}" fill="{right_c}"/>\n'
+        f'    <polygon points="{top_pts}" fill="{top_c}"/>\n'
+        f"  </g>"
     )
 
 
@@ -107,7 +118,9 @@ def render_3d_svg(contributions: dict[date, int], created: date, today: date) ->
             cy = origin_y + (w + d) * sy
             h = 3.0 if count == 0 else 7.0 + (count / max_grid) * 82.0
             lvl = shade_level(count, max_grid)
-            bars.append(iso_bar(cx, cy, sx - 0.8, sy - 0.4, h, PALETTE[lvl]))
+            noun = "contribution" if count == 1 else "contributions"
+            tip = f"{count} {noun} on {cur.strftime('%b')} {cur.day}, {cur.year}"
+            bars.append(iso_bar(cx, cy, sx - 0.8, sy - 0.4, h, PALETTE[lvl], tip))
 
     year_range_label = (
         f"{one_year_ago.strftime('%b')} {one_year_ago.day}, {one_year_ago.year}"
@@ -130,15 +143,15 @@ def render_3d_svg(contributions: dict[date, int], created: date, today: date) ->
   <rect x="0.5" y="0.5" width="839" height="479" rx="12" class="bg"/>
 
   <!-- Top-right callouts -->
-  <text x="580" y="54" class="kicker">1 year total</text>
-  <text x="645" y="92" text-anchor="end" class="big">{total_1y:,}</text>
-  <text x="655" y="76" class="unit">contributions</text>
-  <text x="655" y="94" class="sub">{year_range_label}</text>
+  <text x="540" y="54" class="kicker">1 year total</text>
+  <text x="605" y="92" text-anchor="end" class="big">{total_1y:,}</text>
+  <text x="615" y="76" class="unit">contributions</text>
+  <text x="615" y="94" class="sub">{year_range_label}</text>
 
-  <text x="580" y="138" class="kicker">Busiest day</text>
-  <text x="645" y="176" text-anchor="end" class="big">{busiest_count}</text>
-  <text x="655" y="160" class="unit">contributions</text>
-  <text x="655" y="178" class="sub">{busiest_label}</text>
+  <text x="540" y="138" class="kicker">Busiest day</text>
+  <text x="605" y="176" text-anchor="end" class="big">{busiest_count}</text>
+  <text x="615" y="160" class="unit">{"contribution" if busiest_count == 1 else "contributions"}</text>
+  <text x="615" y="178" class="sub">{busiest_label}</text>
 
   <!-- 3D Isometric Contribution Bars -->
 {bars_svg}
@@ -146,12 +159,12 @@ def render_3d_svg(contributions: dict[date, int], created: date, today: date) ->
   <!-- Bottom-left callouts -->
   <text x="48" y="302" class="kicker">Longest streak</text>
   <text x="108" y="342" text-anchor="end" class="big">{stats["longest_len"]}</text>
-  <text x="118" y="326" class="unit">days</text>
+  <text x="118" y="326" class="unit">{"day" if stats["longest_len"] == 1 else "days"}</text>
   <text x="118" y="344" class="sub">{stats["longest_range"]}</text>
 
   <text x="48" y="388" class="kicker">Current streak</text>
   <text x="108" y="428" text-anchor="end" class="big">{stats["curr_len"]}</text>
-  <text x="118" y="412" class="unit">days</text>
+  <text x="118" y="412" class="unit">{"day" if stats["curr_len"] == 1 else "days"}</text>
   <text x="118" y="430" class="sub">{stats["curr_range"]}</text>
 </svg>
 """
