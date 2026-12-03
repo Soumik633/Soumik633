@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="830" height="96" viewBox="0 0 830 96" role="img" aria-label="Footer, Soumik Pal">
+<title>Footer, Soumik Pal</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171A21"/><stop offset="1" stop-color="#0E1014"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9B8AE0"/><stop offset="1" stop-color="#6FA8C9"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9B8AE0" stop-opacity="0"/><stop offset=".5" stop-color="#9B8AE0" stop-opacity=".8"/><stop offset="1" stop-color="#6FA8C9" stop-opacity="0"/></linearGradient>
+</defs>
+<line x1="0" y1="14" x2="830" y2="14" stroke="url(#fade)"/>
+<text x="415.0" y="52" text-anchor="middle" font-family="'Iowan Old Style', Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="3" fill="#ECEEF2">SOUMIK PAL</text>
+<text x="415.0" y="74" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8B92A1">designed and written by hand  ·  exit 0</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="405" height="72" viewBox="0 0 405 72" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171A21"/><stop offset="1" stop-color="#0E1014"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9B8AE0"/><stop offset="1" stop-color="#6FA8C9"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9B8AE0" stop-opacity="0"/><stop offset=".5" stop-color="#9B8AE0" stop-opacity=".8"/><stop offset="1" stop-color="#6FA8C9" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="404" height="71" rx="14" fill="url(#bg)" stroke="#9B8AE0" stroke-opacity=".7"/>
+<text x="28" y="33.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#ECEEF2">LinkedIn</text>
+<text x="28" y="53.0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8B92A1">in/soumikpal-data</text>
+<path d="M357 42.0 L377 30.0 M367 29.0 L377 30.0 L376 40.0" fill="none" stroke="#ECEEF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
