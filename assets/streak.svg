@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="195" viewBox="0 0 840 195" role="img" aria-label="GitHub contribution statistics">
+  <defs>
+    <style>
+      .bg { fill: #14161B; stroke: #262A33; stroke-width: 1; }
+      .divider { stroke: #262A33; stroke-width: 1; }
+      .num { fill: #ECEEF2; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 28px; font-weight: 700; text-anchor: middle; }
+      .label { fill: #C3C8D4; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; text-anchor: middle; }
+      .label-bold { fill: #ECEEF2; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; text-anchor: middle; }
+      .date { fill: #8B92A1; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 400; text-anchor: middle; }
+      .ring { fill: none; stroke: #9B8AE0; stroke-width: 5; }
+      .fire { fill: #9B8AE0; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="194" rx="12" class="bg"/>
+
+  <!-- Column dividers (4 columns of 210px each) -->
+  <line x1="210" y1="28" x2="210" y2="167" class="divider"/>
+  <line x1="420" y1="28" x2="420" y2="167" class="divider"/>
+  <line x1="630" y1="28" x2="630" y2="167" class="divider"/>
+
+  <!-- Column 1: Total Contributions -->
+  <text x="105" y="76" class="num">153</text>
+  <text x="105" y="114" class="label">Total Contributions</text>
+  <text x="105" y="142" class="date">Aug 9, 2025 - Present</text>
+
+  <!-- Column 2: Current Streak -->
+  <circle cx="315" cy="70" r="34" class="ring"/>
+  <circle cx="315" cy="36" r="10" fill="#14161B"/>
+  <path d="M315 26 C315 26 320.5 31.2 320.5 35.8 C320.5 38.9 318 41.2 315 41.2 C312 41.2 309.5 38.9 309.5 35.8 C309.5 34 310.3 32.1 311.5 30.8 C311.6 32.3 312.6 33.1 313.4 33.1 C312.8 30.8 313.8 27.9 315 26 Z" class="fire"/>
+  <text x="315" y="80" class="num">1</text>
+  <text x="315" y="132" class="label-bold">Current Streak</text>
+  <text x="315" y="158" class="date">Dec 3</text>
+
+  <!-- Column 3: Longest Streak -->
+  <text x="525" y="76" class="num">25</text>
+  <text x="525" y="114" class="label">Longest Streak</text>
+  <text x="525" y="142" class="date">Nov 5 - Nov 29</text>
+
+  <!-- Column 4: Today's Contributions -->
+  <text x="735" y="76" class="num">12</text>
+  <text x="735" y="114" class="label">Today&apos;s Contributions</text>
+  <text x="735" y="142" class="date">Dec 3</text>
+</svg>

@@ -79,7 +79,7 @@ Automation and problem-solving keep me curious, and I learn best by building som
 </table>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Soumik633&hide_border=true&background=14161B&ring=9B8AE0&fire=9B8AE0&currStreakNum=ECEEF2&currStreakLabel=C3C8D4&sideNums=ECEEF2&sideLabels=8B92A1&dates=8B92A1&stroke=262A33&border_radius=12" alt="Soumik633's GitHub contribution streak" width="100%">
+  <img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/streak.svg" alt="Soumik633's GitHub contribution streak and daily contributions" width="100%">
 </div>
 
 <div align="center"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/divider.svg" alt="" width="100%"></div>
