@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Soumik Pal, Computer Science Student exploring Data Science, Machine Learning and Intelligent Automation" width="100%">
+<img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/header.svg" alt="Soumik Pal, Computer Science Student exploring Data Science, Machine Learning and Intelligent Automation" width="100%">
 
-<a href="https://github.com/Soumik633">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1200&color=9B8AE0&center=true&vCenter=true&width=700&height=40&lines=Second-year+CSE+%40+Lovely+Professional+University;Learning+Data+Science+%26+Machine+Learning;Python+%7C+Java+%7C+SQL+%7C+DSA;Building+small%2C+practical+software" alt="Typing animation: Second-year CSE at Lovely Professional University, learning Data Science and Machine Learning, Python, Java, SQL and DSA, building small practical software">
-</a>
+<img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/typing.svg" alt="Second-year CSE at Lovely Professional University, learning Data Science and Machine Learning, Python, Java, SQL and DSA" width="100%">
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/divider.svg" alt="" width="100%">
 
 </div>
 
@@ -18,19 +16,19 @@ I like turning small ideas into working software. Right now I'm building a found
 
 Automation and problem-solving keep me curious, and I learn best by building something practical.
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/divider.svg" alt="" width="100%"></div>
 
 ## Currently exploring
 
-<img src="assets/learning.svg" alt="Currently learning: Python for Data Science, NumPy, Pandas, Data Analysis, Data Visualization, Machine Learning Fundamentals, SQL and Java DSA" width="100%">
+<img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/learning.svg" alt="Currently learning: Python for Data Science, NumPy, Pandas, Data Analysis, Data Visualization, Machine Learning Fundamentals, SQL and Java DSA" width="100%">
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/divider.svg" alt="" width="100%"></div>
 
 ## Tech stack
 
-<img src="assets/tech.svg" alt="Tech stack. Languages: Python, Java, C, SQL, JavaScript. Data science: NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn (learning). Web: HTML, CSS, JavaScript. Database: MySQL. Tools: Git, GitHub, VS Code, Jupyter Notebook, Power BI." width="100%">
+<img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/tech.svg" alt="Tech stack. Languages: Python, Java, C, SQL, JavaScript. Data science: NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn (learning). Web: HTML, CSS, JavaScript. Database: MySQL. Tools: Git, GitHub, VS Code, Jupyter Notebook, Power BI." width="100%">
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/divider.svg" alt="" width="100%"></div>
 
 ## Featured projects
 
@@ -65,7 +63,7 @@ Automation and problem-solving keep me curious, and I learn best by building som
   </tr>
 </table>
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/divider.svg" alt="" width="100%"></div>
 
 ## GitHub analytics
 
@@ -82,11 +80,9 @@ Automation and problem-solving keep me curious, and I learn best by building som
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Soumik633&hide_border=true&background=14161B&ring=9B8AE0&fire=9B8AE0&currStreakNum=ECEEF2&currStreakLabel=C3C8D4&sideNums=ECEEF2&sideLabels=8B92A1&dates=8B92A1&stroke=262A33&border_radius=12&cache_seconds=86400" alt="Soumik633's GitHub contribution streak" width="100%">
-  <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Soumik633&bg_color=14161B&color=C3C8D4&line=9B8AE0&point=ECEEF2&area=true&area_color=9B8AE0&hide_border=true&radius=12" alt="Soumik633's GitHub contribution activity graph" width="100%">
 </div>
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/divider.svg" alt="" width="100%"></div>
 
 ## Beyond the code
 
@@ -94,32 +90,32 @@ Where I practice problem solving and keep my work.
 
 <table>
   <tr>
-    <td><a href="https://leetcode.com/u/Soumik_675/"><img src="assets/lc.svg" alt="LeetCode profile, Soumik_675" width="196"></a></td>
-    <td><a href="https://www.hackerrank.com/profile/soumikpal675"><img src="assets/hr.svg" alt="HackerRank profile, soumikpal675" width="196"></a></td>
-    <td><a href="https://atcoder.jp/users/Soumik_675"><img src="assets/ac.svg" alt="AtCoder profile, Soumik_675" width="196"></a></td>
-    <td><a href="https://github.com/Soumik633"><img src="assets/gh.svg" alt="GitHub profile, Soumik633" width="196"></a></td>
+    <td><a href="https://leetcode.com/u/Soumik_675/"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/lc.svg" alt="LeetCode profile, Soumik_675" width="196"></a></td>
+    <td><a href="https://www.hackerrank.com/profile/soumikpal675"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/hr.svg" alt="HackerRank profile, soumikpal675" width="196"></a></td>
+    <td><a href="https://atcoder.jp/users/Soumik_675"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/ac.svg" alt="AtCoder profile, Soumik_675" width="196"></a></td>
+    <td><a href="https://github.com/Soumik633"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/gh.svg" alt="GitHub profile, Soumik633" width="196"></a></td>
   </tr>
 </table>
 
-<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/divider.svg" alt="" width="100%"></div>
 
 ## Connect with me
 
 <div align="center">
 
-<a href="https://soumikpalportfolio.netlify.app/"><img src="assets/btn-portfolio.svg" alt="Visit my portfolio, soumikpalportfolio.netlify.app" width="405"></a>
+<a href="https://soumikpalportfolio.netlify.app/"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/btn-portfolio.svg" alt="Visit my portfolio, soumikpalportfolio.netlify.app" width="405"></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/soumikpal-data"><img src="assets/btn-linkedin.svg" alt="Connect on LinkedIn, in/soumikpal-data" width="405"></a>
+<a href="https://www.linkedin.com/in/soumikpal-data"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/btn-linkedin.svg" alt="Connect on LinkedIn, in/soumikpal-data" width="405"></a>
 
 <br>
 
-<a href="https://github.com/Soumik633"><img src="assets/pill-gh.svg" alt="GitHub" height="40"></a>
-<a href="https://leetcode.com/u/Soumik_675/"><img src="assets/pill-lc.svg" alt="LeetCode" height="40"></a>
-<a href="https://www.hackerrank.com/profile/soumikpal675"><img src="assets/pill-hr.svg" alt="HackerRank" height="40"></a>
-<a href="https://atcoder.jp/users/Soumik_675"><img src="assets/pill-ac.svg" alt="AtCoder" height="40"></a>
+<a href="https://github.com/Soumik633"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/pill-gh.svg" alt="GitHub" height="40"></a>
+<a href="https://leetcode.com/u/Soumik_675/"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/pill-lc.svg" alt="LeetCode" height="40"></a>
+<a href="https://www.hackerrank.com/profile/soumikpal675"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/pill-hr.svg" alt="HackerRank" height="40"></a>
+<a href="https://atcoder.jp/users/Soumik_675"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/pill-ac.svg" alt="AtCoder" height="40"></a>
 
 <br>
 
-<img src="assets/footer.svg" alt="Soumik Pal" width="100%">
+<img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/footer.svg" alt="Soumik Pal" width="100%">
 
 </div>
