@@ -136,7 +136,7 @@ def fmt_range(start: date, end: date) -> str:
 
 
 def compute_stats(
-    contributions: dict[date, int], created: date, today: date
+    contributions: dict[date, int], created: date, today: date, is_public_only: bool = True
 ) -> dict[str, object]:
     total = sum(v for d, v in contributions.items() if created <= d <= today)
     today_count = contributions.get(today, 0)
@@ -178,6 +178,7 @@ def compute_stats(
 
     return {
         "total": total,
+        "total_label": "Total Public Contributions" if is_public_only else "Total Contributions",
         "created_label": created_label,
         "curr_len": curr_len,
         "curr_range": curr_range,
@@ -212,7 +213,7 @@ def render_svg(stats: dict[str, object]) -> str:
 
   <!-- Column 1: Total Contributions -->
   <text x="105" y="76" class="num">{stats["total"]}</text>
-  <text x="105" y="114" class="label">Total Contributions</text>
+  <text x="105" y="114" class="label">{stats["total_label"]}</text>
   <text x="105" y="142" class="date">{stats["created_label"]}</text>
 
   <!-- Column 2: Current Streak -->
@@ -246,7 +247,7 @@ def main() -> None:
         active_dates = [d for d, count in all_contribs.items() if count > 0]
         created = min(active_dates) if active_dates else date(today.year, 1, 1)
 
-    stats = compute_stats(all_contribs, created, today)
+    stats = compute_stats(all_contribs, created, today, is_public_only=not bool(token))
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(render_svg(stats), encoding="utf-8")
     print(f"Updated {OUTPUT_PATH}: {stats}")
