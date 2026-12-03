@@ -28,6 +28,7 @@ jobs:
       - name: Generate streak SVG
         env:
           GITHUB_USERNAME: ${{ github.repository_owner }}
+          CONTRIB_TOKEN: ${{ secrets.CONTRIB_TOKEN }}
         run: python .github/scripts/update_streak.py
 
       - name: Commit and push if changed

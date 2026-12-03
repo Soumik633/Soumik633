@@ -26,6 +26,63 @@ def fetch_text(url: str) -> str:
         return resp.read().decode("utf-8")
 
 
+def fetch_graphql_contributions(username: str, token: str, today: date) -> tuple[dict[date, int], date]:
+    query = """
+    query($login: String!, $from: DateTime!, $to: DateTime!) {
+      user(login: $login) {
+        createdAt
+        contributionsCollection(from: $from, to: $to) {
+          contributionCalendar {
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+
+    def run_query(start_iso: str, end_iso: str) -> dict:
+        payload = json.dumps(
+            {
+                "query": query,
+                "variables": {"login": username, "from": start_iso, "to": end_iso},
+            }
+        ).encode("utf-8")
+        req = urllib.request.Request(
+            "https://api.github.com/graphql",
+            data=payload,
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Content-Type": "application/json",
+                "User-Agent": "GitHub-Profile-Streak-Updater",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+
+    first_res = run_query(f"{today.year}-01-01T00:00:00Z", f"{today.year}-12-31T23:59:59Z")
+    user_data = first_res["data"]["user"]
+    created = date.fromisoformat(user_data["createdAt"][:10])
+
+    all_contribs: dict[date, int] = {}
+    for week in user_data["contributionsCollection"]["contributionCalendar"]["weeks"]:
+        for day in week["contributionDays"]:
+            all_contribs[date.fromisoformat(day["date"])] = day["contributionCount"]
+
+    for year in range(created.year, today.year):
+        res = run_query(f"{year}-01-01T00:00:00Z", f"{year}-12-31T23:59:59Z")
+        weeks = res["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+        for week in weeks:
+            for day in week["contributionDays"]:
+                all_contribs[date.fromisoformat(day["date"])] = day["contributionCount"]
+
+    return all_contribs, created
+
+
 def fetch_all_contributions(username: str, current_year: int) -> dict[date, int]:
     all_contribs: dict[date, int] = {}
     for year in range(current_year, current_year - 10, -1):
@@ -181,10 +238,13 @@ def render_svg(stats: dict[str, object]) -> str:
 
 def main() -> None:
     today = datetime.now(IST).date()
-    all_contribs = fetch_all_contributions(USERNAME, today.year)
-
-    active_dates = [d for d, count in all_contribs.items() if count > 0]
-    created = min(active_dates) if active_dates else date(today.year, 1, 1)
+    token = os.environ.get("CONTRIB_TOKEN", "").strip()
+    if token:
+        all_contribs, created = fetch_graphql_contributions(USERNAME, token, today)
+    else:
+        all_contribs = fetch_all_contributions(USERNAME, today.year)
+        active_dates = [d for d, count in all_contribs.items() if count > 0]
+        created = min(active_dates) if active_dates else date(today.year, 1, 1)
 
     stats = compute_stats(all_contribs, created, today)
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
