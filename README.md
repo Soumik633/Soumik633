@@ -1,120 +1,125 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Soumik%20Pal&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=CSE%20Student%20%40%20LPU&descSize=18&descAlignY=55&textBg=false"/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Learning%20by%20building%2C%20growing%20by%20doing.." alt="Typing introduction" />
-</p>
-
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=Soumik633">
-    <img src="https://komarev.com/ghpvc/?username=Soumik633&label=Profile%20views&color=00FFFF&style=flat-square" alt="Soumik633's profile views" />
-  </a>
-</p>
-
-<img src="https://i.pinimg.com/736x/39/2f/f2/392ff28b2dac432be2e5779031d22d1a.jpg" alt="Banner" width="100%"/>
-
-## 📌 About Me
-- I'm currently learning Machine Learning & Data Science ...
-- I'm looking to collaborate on Open Source Web & Data Science projects ...
-- I'm looking for help with Real-world ML projects & advanced Data Science concepts ...
-
-
-## 🧠 My Focus Areas
-- Data Science
-- AI/ML Research and Integration
-- Open Source Contribution
-- Web Development
-- Python Development
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/Soumik633">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Soumik633&cache_seconds=7200&layout=compact&theme=merko&border_radius=10" alt="Soumik633's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=Soumik633&theme=merko&hide_border=true&cache_seconds=86400" alt="Soumik633's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Soumik633&theme=merko&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Hi 👋, I'm Soumik Pal's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Soumik633&theme=merko&radius=10" alt="Soumik633's Activity Graph" />
-</p>
-
-
-## 🛠️ Languages & Tools
-
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
-
-</p>
-
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />
-
-</p>
-
-<h3 align="center">Backend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />
-
-</p>
-
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />
-
-</p>
-
-<h3 align="center">DevOps & Cloud</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="40" />
-
-</p>
-
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
-
-</p>
-
-<p align="center">
-  <a href="https://github.com/Soumik633">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Soumik633&langs_count=8&layout=compact&theme=merko&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
-
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/soumikpal-data">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="mailto:info.soumikpal@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://soumikpalcv.netlify.app/">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
-</p>
-
-<p align="center"><a href="https://www.buymeacoffee.com/Soumik633" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
-
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
+
+<img src="assets/header.svg" alt="Soumik Pal, Computer Science Student exploring Data Science, Machine Learning and Intelligent Automation" width="100%">
+
+<a href="https://github.com/Soumik633">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1200&color=9B8AE0&center=true&vCenter=true&width=700&height=40&lines=Second-year+CSE+%40+Lovely+Professional+University;Learning+Data+Science+%26+Machine+Learning;Python+%7C+Java+%7C+SQL+%7C+DSA;Building+small%2C+practical+software" alt="Typing animation: Second-year CSE at Lovely Professional University, learning Data Science and Machine Learning, Python, Java, SQL and DSA, building small practical software">
+</a>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
 </div>
 
+## About
+
+I'm a second-year B.Tech student in Computer Science and Engineering at **Lovely Professional University**, specializing in **Data Science and Machine Learning**.
+
+I like turning small ideas into working software. Right now I'm building a foundation in Python, data analysis and visualization, while practicing Java and data structures and algorithms on the side. I'm learning to work with data using NumPy and Pandas, and taking my first steps into machine learning.
+
+Automation and problem-solving keep me curious, and I learn best by building something practical.
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+
+## Currently exploring
+
+<img src="assets/learning.svg" alt="Currently learning: Python for Data Science, NumPy, Pandas, Data Analysis, Data Visualization, Machine Learning Fundamentals, SQL and Java DSA" width="100%">
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+
+## Tech stack
+
+<img src="assets/tech.svg" alt="Tech stack. Languages: Python, Java, C, SQL, JavaScript. Data science: NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn (learning). Web: HTML, CSS, JavaScript. Database: MySQL. Tools: Git, GitHub, VS Code, Jupyter Notebook, Power BI." width="100%">
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/QR-Forge-Create-Beautiful-QR-Codes-Instantly">QR Forge</a></h3>
+      <p>A QR code generator for text, links and files, with logo embedding and multiple design styles.</p>
+      <p><code>JavaScript</code></p>
+      <p><a href="https://github.com/Soumik633/QR-Forge-Create-Beautiful-QR-Codes-Instantly">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/Quantix-Pro-Scientific-Calculator">Quantix Pro Scientific Calculator</a></h3>
+      <p>A responsive scientific calculator web app with advanced math functions and a clean interface.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/Soumik633/Quantix-Pro-Scientific-Calculator">Repository</a> &nbsp;·&nbsp; <a href="https://quantixbysoumik.netlify.app/">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/GitHub-User-Finder">GitHub User Finder</a></h3>
+      <p>Search GitHub users and see their profiles, repositories and key details in real time through the GitHub API.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Tailwind CSS</code> <code>GitHub API</code></p>
+      <p><a href="https://github.com/Soumik633/GitHub-User-Finder">Repository</a> &nbsp;·&nbsp; <a href="https://githubuserfinderbysoumik.netlify.app/">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/Greenomics-Webpage">Greenomics</a></h3>
+      <p>A web application for exploring deforestation and its economic impact.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/Soumik633/Greenomics-Webpage">Repository</a> &nbsp;·&nbsp; <a href="https://greenomics-webpage.onrender.com">Live demo</a></p>
+    </td>
+  </tr>
+</table>
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+
+## GitHub analytics
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Soumik633&show_icons=true&hide_border=true&bg_color=14161B&title_color=9B8AE0&text_color=C3C8D4&icon_color=9B8AE0&border_radius=12&cache_seconds=86400" alt="Soumik633's GitHub statistics" width="100%">
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Soumik633&layout=compact&langs_count=6&hide_border=true&bg_color=14161B&title_color=9B8AE0&text_color=C3C8D4&border_radius=12&cache_seconds=86400" alt="Soumik633's most used programming languages" width="100%">
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Soumik633&hide_border=true&background=14161B&ring=9B8AE0&fire=9B8AE0&currStreakNum=ECEEF2&currStreakLabel=C3C8D4&sideNums=ECEEF2&sideLabels=8B92A1&dates=8B92A1&stroke=262A33&border_radius=12&cache_seconds=86400" alt="Soumik633's GitHub contribution streak" width="100%">
+  <br><br>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Soumik633&bg_color=14161B&color=C3C8D4&line=9B8AE0&point=ECEEF2&area=true&area_color=9B8AE0&hide_border=true&radius=12" alt="Soumik633's GitHub contribution activity graph" width="100%">
+</div>
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+
+## Beyond the code
+
+Where I practice problem solving and keep my work.
+
+<table>
+  <tr>
+    <td><a href="https://leetcode.com/u/Soumik_675/"><img src="assets/lc.svg" alt="LeetCode profile, Soumik_675" width="196"></a></td>
+    <td><a href="https://www.hackerrank.com/profile/soumikpal675"><img src="assets/hr.svg" alt="HackerRank profile, soumikpal675" width="196"></a></td>
+    <td><a href="https://atcoder.jp/users/Soumik_675"><img src="assets/ac.svg" alt="AtCoder profile, Soumik_675" width="196"></a></td>
+    <td><a href="https://github.com/Soumik633"><img src="assets/gh.svg" alt="GitHub profile, Soumik633" width="196"></a></td>
+  </tr>
+</table>
+
+<div align="center"><img src="assets/divider.svg" alt="" width="100%"></div>
+
+## Connect with me
+
+<div align="center">
+
+<a href="https://soumikpalportfolio.netlify.app/"><img src="assets/btn-portfolio.svg" alt="Visit my portfolio, soumikpalportfolio.netlify.app" width="405"></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/soumikpal-data"><img src="assets/btn-linkedin.svg" alt="Connect on LinkedIn, in/soumikpal-data" width="405"></a>
+
+<br>
+
+<a href="https://github.com/Soumik633"><img src="assets/pill-gh.svg" alt="GitHub" height="40"></a>
+<a href="https://leetcode.com/u/Soumik_675/"><img src="assets/pill-lc.svg" alt="LeetCode" height="40"></a>
+<a href="https://www.hackerrank.com/profile/soumikpal675"><img src="assets/pill-hr.svg" alt="HackerRank" height="40"></a>
+<a href="https://atcoder.jp/users/Soumik_675"><img src="assets/pill-ac.svg" alt="AtCoder" height="40"></a>
+
+<br>
+
+<img src="assets/footer.svg" alt="Soumik Pal" width="100%">
+
+</div>
