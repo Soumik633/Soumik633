@@ -30,9 +30,23 @@ Automation and problem-solving keep me curious, and I learn best by building som
 
 <div align="center"><img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/divider.svg" alt="" width="100%"></div>
 
-## Featured projects
+## Public repositories
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/EduPulse-Pro-Smart-Class-AI-Sync">EduPulse Pro — Smart Class AI Sync</a></h3>
+      <p>AI-powered classroom assistant with real-time ESP32 lecture transcription, Ollama (LLaMA 3) note generation, and instant PDF delivery.</p>
+      <p><code>TypeScript</code></p>
+      <p><a href="https://github.com/Soumik633/EduPulse-Pro-Smart-Class-AI-Sync">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/Soumik_Portfolio">Soumik Portfolio</a></h3>
+      <p>Personal portfolio showcasing skills, projects, technical expertise, and developer journey in CS, Data Science, and ML.</p>
+      <p><code>HTML</code></p>
+      <p><a href="https://github.com/Soumik633/Soumik_Portfolio">Repository</a> &nbsp;·&nbsp; <a href="https://soumikpalportfolio.netlify.app/">Live demo</a></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Soumik633/QR-Forge-Create-Beautiful-QR-Codes-Instantly">QR Forge</a></h3>
@@ -56,9 +70,65 @@ Automation and problem-solving keep me curious, and I learn best by building som
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Soumik633/Greenomics-Webpage">Greenomics</a></h3>
-      <p>A web application for exploring deforestation and its economic impact.</p>
+      <p>An interactive web application exploring deforestation and its economic, environmental, and social impacts.</p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
       <p><a href="https://github.com/Soumik633/Greenomics-Webpage">Repository</a> &nbsp;·&nbsp; <a href="https://greenomics-webpage.onrender.com">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/DSA_in_Java">DSA in Java</a></h3>
+      <p>Data Structures and Algorithms practice and implementations in Java.</p>
+      <p><code>Java</code></p>
+      <p><a href="https://github.com/Soumik633/DSA_in_Java">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/Portfolio_Website">Portfolio Website</a></h3>
+      <p>Responsive personal portfolio built with HTML, CSS, and JavaScript to highlight web development and data science work.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/Soumik633/Portfolio_Website">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/Beginner-Level-Calculator">Beginner Level Calculator</a></h3>
+      <p>A beginner-friendly calculator built using HTML, CSS, and JavaScript supporting basic arithmetic operations.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/Soumik633/Beginner-Level-Calculator">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/Square-Circle-Game">Square Circle Game</a></h3>
+      <p>Interactive CSS project displaying a Square, Diamond, and Circle with hover animations and transitions.</p>
+      <p><code>CSS</code></p>
+      <p><a href="https://github.com/Soumik633/Square-Circle-Game">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/Cartoon-Character-Card-Display">Cartoon Character Card Display</a></h3>
+      <p>Displays cartoon character cards using HTML and CSS with overlapping card styling, hover effects, and responsive layout.</p>
+      <p><code>HTML</code> <code>CSS</code></p>
+      <p><a href="https://github.com/Soumik633/Cartoon-Character-Card-Display">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/Beginner-Level-Personal-Portfolio-Website">Beginner Level Personal Portfolio</a></h3>
+      <p>A clean, responsive portfolio showcasing skills, education, projects, and contact links.</p>
+      <p><code>HTML</code></p>
+      <p><a href="https://github.com/Soumik633/Beginner-Level-Personal-Portfolio-Website">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/Random-Password-Generator">Random Password Generator</a></h3>
+      <p>Python password generator that creates a 10-character password combining letters and digits using random selection.</p>
+      <p><code>Python</code></p>
+      <p><a href="https://github.com/Soumik633/Random-Password-Generator">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/Rock-Paper-Scissors-Game">Rock Paper Scissors Game</a></h3>
+      <p>Python Rock-Paper-Scissors CLI game using conditional logic and the random module.</p>
+      <p><code>Python</code></p>
+      <p><a href="https://github.com/Soumik633/Rock-Paper-Scissors-Game">Repository</a></p>
     </td>
   </tr>
 </table>
