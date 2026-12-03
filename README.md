@@ -149,7 +149,7 @@ Automation and problem-solving keep me curious, and I learn best by building som
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://github-stats-extended.vercel.app/api?username=Soumik633&show_icons=true&hide_border=true&bg_color=14161B&title_color=9B8AE0&text_color=C3C8D4&icon_color=9B8AE0&border_radius=12" alt="Soumik633's GitHub statistics" width="100%">
+      <img src="https://raw.githubusercontent.com/Soumik633/Soumik633/main/assets/github-stats.svg" alt="Soumik633's GitHub statistics" width="100%">
     </td>
     <td width="50%" valign="top">
       <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Soumik633&layout=compact&langs_count=6&hide_border=true&bg_color=14161B&title_color=9B8AE0&text_color=C3C8D4&border_radius=12" alt="Soumik633's most used programming languages" width="100%">
