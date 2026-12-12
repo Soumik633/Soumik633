@@ -13,9 +13,9 @@
 
   <!-- Top-right callouts -->
   <text x="540" y="54" class="kicker">1 year total</text>
-  <text x="605" y="92" text-anchor="end" class="big">281</text>
+  <text x="605" y="92" text-anchor="end" class="big">297</text>
   <text x="615" y="76" class="unit">contributions</text>
-  <text x="615" y="94" class="sub">Dec 11, 2025 - Dec 11, 2026</text>
+  <text x="615" y="94" class="sub">Dec 12, 2025 - Dec 12, 2026</text>
 
   <text x="540" y="138" class="kicker">Busiest day</text>
   <text x="605" y="176" text-anchor="end" class="big">22</text>
@@ -2238,20 +2238,26 @@
     <polygon points="699.2,413.7 709.8,419.0 699.2,424.3 688.6,419.0" fill="#0E4429"/>
   </g>
   <g>
-    <title>0 contributions on Dec 11, 2026</title>
-    <polygon points="677.2,439.9 687.8,445.2 687.8,448.2 677.2,442.9" fill="#191C23"/>
-    <polygon points="687.8,445.2 698.4,439.9 698.4,442.9 687.8,448.2" fill="#15181E"/>
-    <polygon points="687.8,434.6 698.4,439.9 687.8,445.2 677.2,439.9" fill="#1E222A"/>
+    <title>1 contribution on Dec 11, 2026</title>
+    <polygon points="677.2,432.2 687.8,437.5 687.8,448.2 677.2,442.9" fill="#0A3620"/>
+    <polygon points="687.8,437.5 698.4,432.2 698.4,442.9 687.8,448.2" fill="#072918"/>
+    <polygon points="687.8,426.9 698.4,432.2 687.8,437.5 677.2,432.2" fill="#0E4429"/>
+  </g>
+  <g>
+    <title>15 contributions on Dec 12, 2026</title>
+    <polygon points="665.8,385.7 676.4,391.0 676.4,453.9 665.8,448.6" fill="#1F8A36"/>
+    <polygon points="676.4,391.0 687.0,385.7 687.0,448.6 676.4,453.9" fill="#186E2A"/>
+    <polygon points="676.4,380.4 687.0,385.7 676.4,391.0 665.8,385.7" fill="#26A641"/>
   </g>
 
   <!-- Bottom-left callouts -->
   <text x="48" y="302" class="kicker">Longest streak</text>
-  <text x="108" y="342" text-anchor="end" class="big">36</text>
+  <text x="108" y="342" text-anchor="end" class="big">38</text>
   <text x="118" y="326" class="unit">days</text>
-  <text x="118" y="344" class="sub">Nov 5 - Dec 10</text>
+  <text x="118" y="344" class="sub">Nov 5 - Dec 12</text>
 
   <text x="48" y="388" class="kicker">Current streak</text>
-  <text x="108" y="428" text-anchor="end" class="big">36</text>
+  <text x="108" y="428" text-anchor="end" class="big">38</text>
   <text x="118" y="412" class="unit">days</text>
-  <text x="118" y="430" class="sub">Nov 5 - Dec 10</text>
+  <text x="118" y="430" class="sub">Nov 5 - Dec 12</text>
 </svg>
