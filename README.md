@@ -36,16 +36,16 @@ Automation and problem-solving keep me curious, and I learn best by building som
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Soumik633/Soumik_Portfolio">Soumik Portfolio</a></h3>
-      <p>A modern and responsive personal portfolio showcasing my skills, projects, technical expertise, and developer journey in Computer Science, Data Science, and Machine Learning.</p>
-      <p><code>HTML</code></p>
-      <p><a href="https://github.com/Soumik633/Soumik_Portfolio">Repository</a> &nbsp;·&nbsp; <a href="https://soumikpalportfolio.netlify.app/">Live demo</a></p>
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/Soumik633/DSA_in_Java">DSA in Java</a></h3>
       <p>DSA in Java</p>
       <p><code>Java</code></p>
       <p><a href="https://github.com/Soumik633/DSA_in_Java">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Soumik633/Soumik_Portfolio">Soumik Portfolio</a></h3>
+      <p>A modern and responsive personal portfolio showcasing my skills, projects, technical expertise, and developer journey in Computer Science, Data Science, and Machine Learning.</p>
+      <p><code>HTML</code></p>
+      <p><a href="https://github.com/Soumik633/Soumik_Portfolio">Repository</a> &nbsp;·&nbsp; <a href="https://soumikpalportfolio.netlify.app/">Live demo</a></p>
     </td>
   </tr>
   <tr>
