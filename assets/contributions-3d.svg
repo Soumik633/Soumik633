@@ -13,7 +13,7 @@
 
   <!-- Top-right callouts -->
   <text x="540" y="54" class="kicker">1 year total</text>
-  <text x="605" y="92" text-anchor="end" class="big">500</text>
+  <text x="605" y="92" text-anchor="end" class="big">538</text>
   <text x="615" y="76" class="unit">contributions</text>
   <text x="615" y="94" class="sub">Dec 21, 2025 - Dec 21, 2026</text>
 
@@ -2214,10 +2214,10 @@
     <polygon points="744.8,320.1 755.4,325.4 744.8,330.7 734.2,325.4" fill="#39D353"/>
   </g>
   <g>
-    <title>6 contributions on Dec 21, 2026</title>
-    <polygon points="722.8,404.2 733.4,409.5 733.4,425.4 722.8,420.1" fill="#0A3620"/>
-    <polygon points="733.4,409.5 744.0,404.2 744.0,420.1 733.4,425.4" fill="#072918"/>
-    <polygon points="733.4,398.9 744.0,404.2 733.4,409.5 722.8,404.2" fill="#0E4429"/>
+    <title>44 contributions on Dec 21, 2026</title>
+    <polygon points="722.8,347.5 733.4,352.8 733.4,425.4 722.8,420.1" fill="#2EB345"/>
+    <polygon points="733.4,352.8 744.0,347.5 744.0,420.1 733.4,425.4" fill="#249137"/>
+    <polygon points="733.4,342.2 744.0,347.5 733.4,352.8 722.8,347.5" fill="#39D353"/>
   </g>
 
   <!-- Bottom-left callouts -->
