@@ -15,7 +15,7 @@
   <text x="540" y="54" class="kicker">1 year total</text>
   <text x="605" y="92" text-anchor="end" class="big">538</text>
   <text x="615" y="76" class="unit">contributions</text>
-  <text x="615" y="94" class="sub">Dec 21, 2025 - Dec 21, 2026</text>
+  <text x="615" y="94" class="sub">Dec 22, 2025 - Dec 22, 2026</text>
 
   <text x="540" y="138" class="kicker">Busiest day</text>
   <text x="605" y="176" text-anchor="end" class="big">55</text>
@@ -2218,6 +2218,12 @@
     <polygon points="722.8,347.5 733.4,352.8 733.4,425.4 722.8,420.1" fill="#2EB345"/>
     <polygon points="733.4,352.8 744.0,347.5 744.0,420.1 733.4,425.4" fill="#249137"/>
     <polygon points="733.4,342.2 744.0,347.5 733.4,352.8 722.8,347.5" fill="#39D353"/>
+  </g>
+  <g>
+    <title>0 contributions on Dec 22, 2026</title>
+    <polygon points="711.4,422.8 722.0,428.1 722.0,431.1 711.4,425.8" fill="#191C23"/>
+    <polygon points="722.0,428.1 732.6,422.8 732.6,425.8 722.0,431.1" fill="#15181E"/>
+    <polygon points="722.0,417.5 732.6,422.8 722.0,428.1 711.4,422.8" fill="#1E222A"/>
   </g>
 
   <!-- Bottom-left callouts -->
