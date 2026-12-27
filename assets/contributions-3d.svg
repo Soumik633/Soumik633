@@ -13,7 +13,7 @@
 
   <!-- Top-right callouts -->
   <text x="540" y="54" class="kicker">1 year total</text>
-  <text x="605" y="92" text-anchor="end" class="big">544</text>
+  <text x="605" y="92" text-anchor="end" class="big">545</text>
   <text x="615" y="76" class="unit">contributions</text>
   <text x="615" y="94" class="sub">Dec 27, 2025 - Dec 27, 2026</text>
 
@@ -2208,20 +2208,20 @@
     <polygon points="665.0,429.1 675.6,434.4 665.0,439.7 654.4,434.4" fill="#0E4429"/>
   </g>
   <g>
-    <title>0 contributions on Dec 27, 2026</title>
-    <polygon points="734.2,411.4 744.8,416.7 744.8,419.7 734.2,414.4" fill="#191C23"/>
-    <polygon points="744.8,416.7 755.4,411.4 755.4,414.4 744.8,419.7" fill="#15181E"/>
-    <polygon points="744.8,406.1 755.4,411.4 744.8,416.7 734.2,411.4" fill="#1E222A"/>
+    <title>1 contribution on Dec 27, 2026</title>
+    <polygon points="734.2,405.9 744.8,411.2 744.8,419.7 734.2,414.4" fill="#0A3620"/>
+    <polygon points="744.8,411.2 755.4,405.9 755.4,414.4 744.8,419.7" fill="#072918"/>
+    <polygon points="744.8,400.6 755.4,405.9 744.8,411.2 734.2,405.9" fill="#0E4429"/>
   </g>
 
   <!-- Bottom-left callouts -->
   <text x="48" y="302" class="kicker">Longest streak</text>
-  <text x="108" y="342" text-anchor="end" class="big">52</text>
+  <text x="108" y="342" text-anchor="end" class="big">53</text>
   <text x="118" y="326" class="unit">days</text>
-  <text x="118" y="344" class="sub">Nov 5 - Dec 26</text>
+  <text x="118" y="344" class="sub">Nov 5 - Dec 27</text>
 
   <text x="48" y="388" class="kicker">Current streak</text>
-  <text x="108" y="428" text-anchor="end" class="big">52</text>
+  <text x="108" y="428" text-anchor="end" class="big">53</text>
   <text x="118" y="412" class="unit">days</text>
-  <text x="118" y="430" class="sub">Nov 5 - Dec 26</text>
+  <text x="118" y="430" class="sub">Nov 5 - Dec 27</text>
 </svg>
